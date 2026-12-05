@@ -1,10 +1,10 @@
 {
   "@context": "https://openvex.dev/ns/v0.2.0",
-  "@id": "https://gitea.sparafucile.net/k8s-apps/quarantine-wrapper/vex/2026-11-10T07:02:13Z",
+  "@id": "https://gitea.sparafucile.net/k8s-apps/quarantine-wrapper/vex/2026-12-05T06:33:57Z",
   "author": "vex-system/vex-pr-generator",
   "role": "automated-pipeline",
-  "timestamp": "2026-11-10T07:02:13Z",
-  "version": 25,
+  "timestamp": "2026-12-05T06:33:57Z",
+  "version": 26,
   "statements": [
     {
       "vulnerability": {
@@ -26545,6 +26545,636 @@
       "status": "affected",
       "justification": "vulnerable_code_not_in_execute_path",
       "impact_statement": "Vulnerable component is loaded into the memory"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5450"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc-bin"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Calling the scanf family of functions with a %mc (malloc'd character match) in the GNU C Library version 2.7 to vers"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-12087"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/perl-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Socket versions before 2.041 for Perl have an out-of-bounds heap read.  In Socket.xs, pack_ip_mreq_source() checks t"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-48959"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/perl-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** IO::Uncompress::Unzip versions before 2.220 for Perl allow CPU exhaustion via per-byte read loop in fastForward.  fa"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5928"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc-bin"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Calling the ungetwc function on a FILE stream with wide characters encoded in a character set that has overlaps betw"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-48961"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/perl-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** IO::Compress versions from 2.207 before 2.220 for Perl ship a zipdetails CLI tool that crashes with undefined subrou"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-7017"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/perl-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** HTTP::Tiny versions before 0.095 for Perl forward credential headers to cross-origin redirect targets.  When the ser"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5435"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc-bin"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** The deprecated functions ns_printrrf, ns_printrr and fp_nquery in the GNU C Library version 2.2 and newer fail to en"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-11822"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libsqlite3-0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** SQLite before 3.53.2 contains memory corruption vulnerabilities in the FTS5 full-text search extension that allow at"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-11824"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libsqlite3-0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** SQLite before 3.53.2 contains a heap-based buffer overflow vulnerability in the FTS5 full-text search extension that"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-54370"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libacl1"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** acl before version 2.4.0 contains a time-of-check to time-of-use (TOCTOU) race condition vulnerability that allows l"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-57585"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/msgpack"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "MessagePack for Python: Out-of-bounds read / crash on Unpacker reuse after a caught error\n**Target:** Python\n**Type:** python-pkg\n**Fixed version:** 1.2.1\n\n### Impact\n\nIf the Unpacker is used repeated"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-47273"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/setuptools"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "setuptools: Path Traversal Vulnerability in setuptools PackageIndex\n**Target:** Python\n**Type:** python-pkg\n**Fixed version:** 78.1.1\n\nsetuptools is a package that allows users to download, build, ins"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-14456"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libssl3t64"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Issue summary: When an OpenSSL QUIC server (Listener SSL object) processes valid QUIC Initial packets for unknown de"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-85091"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/zlib1g"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** zlib versions 1.3.1.2 through 1.3.2 contain a heap buffer overflow vulnerability in the gz_vacate() function when pr"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-19499"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc-bin"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Calling strfmon and strfmon_l in the GNU C Library version 2.38 to 2.44 can write past the end of the caller-supplie"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-76642"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/bsdutils"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** util-linux versions through 2.41.5 and 2.42.2 fail to check mount helper exit status before running post-mount hooks"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78409"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/bsdutils"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** The X-mount.subdir option uses a detached-tree fast path on Linux 6.15 and later and passes the configured subdirect"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78408"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/bsdutils"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** The nsenter --join-cgroup option opens the target cgroup.procs file as root and leaves that file descriptor open acr"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-89161"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libpcre2-8-0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** In PCRE2 before 10.48, pcre2_jit_match mishandles a previously copied subject being passed in as a context. An incor"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78410"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/bsdutils"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** A flaw was found in util-linux. Restricted bind mounts take the source path from fstab but do not pin that source be"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-82560"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/perl-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Pod::Text versions before 6.1.1 for Perl allow CPU and memory exhaustion formatting a POD document whose =over nesti"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-72897"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libssl3t64"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Related Vulnerability Description:** Issue summary: A TLS server that calls SSL_set_SSL_CTX() to switch a\nconnection to a different SSL_CTX part "
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84784"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libssl3t64"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Related Vulnerability Description:** Issue summary: A malicious remote peer may flood the local QUIC\nstack with NEW_CONNECTION_ID frames by avoid"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97687"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "urllib3: urllib3: Traffic interception via HTTPS proxy TLS configuration override\n**Target:** Python\n**Type:** python-pkg\n**Fixed version:** 2.8.0\n\nurllib3 is an HTTP client library for Python. From 1"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97689"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/urllib3"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "urllib3: urllib3: Denial of Service via unbounded memory allocation in chunk parser\n**Target:** Python\n**Type:** python-pkg\n**Fixed version:** 2.8.0\n\nurllib3 is an HTTP client library for Python. From"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-114613"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:pypi/msgpack"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "msgpack: msgpack: Denial of Service via memory leak during map deserialization\n**Target:** Python\n**Type:** python-pkg\n**Fixed version:** 1.2.3\n\nMessagePack is the serializer implementation for Python"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-76844"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/zlib1g"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns wit"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-95619"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/gcc-14-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** A flaw was found in libstdc++. An integer overflow can occur when processing large inputs to the aligned operator ne"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102010"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/gcc-14-base"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** A flaw was found in GCC. When an application calls the erase_if function on a binary heap priority queue in libstdc+"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119379"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libsqlite3-0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** SQLite before 3.54.0 built with the session extension contains a heap buffer overflow vulnerability in sqlite3change"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84243"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc-bin"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** The gettext family of functions in the GNU C Library version 2.0 and later accept LANGUAGE environment variable entr"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119374"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libsqlite3-0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** SQLite before 3.54.0 built with FTS5 contains a heap buffer overflow in fts5DoSecureDelete() that allows attackers t"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119373"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libsqlite3-0"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** SQLite before 3.54.0 built with FTS5 contains a heap buffer overflow in fts5MergeRowidLists() that undersizes the ou"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107493"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libssl3t64"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Issue summary: When an application passes a stack to PEM_X509_INFO_read_bio_ex() to add entries to, and reading fail"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-95691"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/openssl"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Issue summary: A retransmitted QUIC CRYPTO frame can release packet storage while the TLS record layer retains a dir"
     }
   ]
 }
