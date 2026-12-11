@@ -13,6 +13,7 @@ Generisches Helm Chart zum Erstellen isolierter Quarantine-Umgebungen fuer belie
 | **Isolation** | NetworkPolicy + CiliumNetworkPolicy (default-deny) |
 | **CA** | Auto-generiert via OpenBao K8s Auth + ExternalSecret + CronJob-Distribution |
 | **mitmweb PW** | Auto-generiert via OpenBao, als `web_password` an mitmweb uebergeben |
+| **mitmweb Flow-Limit** | Addon `chart/files/flow_limit.py`: behaelt max. `mitmproxy.flowLimit.count` (1000) Flows bzw. `flowLimit.bytes` (256 MiB) Body-Daten; aelteste fertige, nicht markierte Flows werden entfernt (mitmproxy hat kein eigenes Limit) |
 | **Auth** | Authentik Proxy-Provider (PostSync-Job, auto-discovery in App- UND GW-Namespace) |
 | **ControlCenter** | Web-UI fuer Whitelist, Denied-Logs, Traffic, Pods, Health (optional) |
 
