@@ -154,6 +154,12 @@ mitmproxy:
     limits:
       memory: "4Gi"
       cpu: "1000m"
+  # Flow-Store-Limit (Addon files/flow_limit.py): entfernt die aeltesten fertigen,
+  # nicht markierten Flows, sobald Anzahl ODER gespeicherte Body-Bytes ueberschritten
+  # sind. 0 = Limit aus. Laufende und markierte Flows bleiben immer erhalten.
+  flowLimit:
+    count: 1000
+    bytes: 268435456            # 256 MiB
   authentik:
     enabled: true              # mitmweb hinter Authentik
     accessGroup: ""            # Optional: Authentik Group-Name fuer Policy-Binding (z.B. "mitmweb-access")
