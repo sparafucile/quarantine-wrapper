@@ -1,10 +1,10 @@
 {
   "@context": "https://openvex.dev/ns/v0.2.0",
-  "@id": "https://gitea.sparafucile.net/k8s-apps/quarantine-wrapper/vex/2026-12-07T06:36:52Z",
+  "@id": "https://gitea.sparafucile.net/k8s-apps/quarantine-wrapper/vex/2026-12-13T06:43:21Z",
   "author": "vex-system/vex-pr-generator",
   "role": "automated-pipeline",
-  "timestamp": "2026-12-07T06:36:52Z",
-  "version": 27,
+  "timestamp": "2026-12-13T06:43:21Z",
+  "version": 28,
   "statements": [
     {
       "vulnerability": {
@@ -27265,6 +27265,42 @@
       "status": "not_affected",
       "justification": "vulnerable_code_not_in_execute_path",
       "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** Issue summary: A DANE-enabled TLS client may crash by dereferencing a NULL pointer when processing an unusual combin"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-146837"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc6"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contai"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-146838"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/quarantine-controlcenter",
+          "subcomponents": [
+            {
+              "@id": "pkg:deb/debian/libc-bin"
+            }
+          ]
+        }
+      ],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "**Vulnerability Namespace:** debian:distro:debian:13\n**Vulnerability Description:** MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an i"
     }
   ]
 }
